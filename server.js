@@ -30,6 +30,17 @@ app.put("/user", (req, res) => {
 
 });
 
+
+app.delete("/user", (req, res) => {
+
+    demoData = null;
+
+    res.json({
+        message: "User deleted successfully"
+    });
+
+});
+
 const PORT = 5000;
 
 app.listen(PORT, () => {
