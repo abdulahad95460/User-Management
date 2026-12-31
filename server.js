@@ -19,6 +19,17 @@ app.post("/user", (req, res) => {
         });
 });
 
+app.put("/user", (req, res) => {
+
+    demoData = req.body;
+
+    res.json({
+        message: "Data updated successfully",
+        data: demoData
+    });
+
+});
+
 const PORT = 5000;
 
 app.listen(PORT, () => {
