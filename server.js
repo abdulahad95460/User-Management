@@ -5,12 +5,14 @@ const app = express();
 
 app.use(express.json());
 
+let demoData = null;
+
 app.get("/", (req, res) => {
     res.send("User API is running");
 });
 app.post("/user", (req, res) => {
 
-    const demoData = req.body;
+     demoData = req.body;
     res.json({
         message : "data received",
         data : demoData
