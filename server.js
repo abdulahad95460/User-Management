@@ -1,7 +1,14 @@
 
 const express = require("express");
 
+const mongoose = require("mongoose");
+
 const app = express();
+
+mongoose.connect("mongodb://127.0.0.1:27017/user-management")
+    .then(() => console.log("MongoDB connected successfully"))
+    .catch((err) => console.log(err));
+
 
 app.use(express.json());
 
